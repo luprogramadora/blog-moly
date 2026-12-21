@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Conheça Moly e seus seis pequenos tesouros. Um reino encantado de amor, patinhas e memórias.">
+
+    <meta name="theme-color" content="#FFF8F0">
+
+    <title>Meu Pequeno Reino Felino</title>
+
+    <!-- Fontes -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+
+    <link rel="icon" type="image/png" href="img/logo/logo-reino.png..png">
+
+    <!-- Proteção dos ícones personalizados -->
+
+    <style>
+        img.icone-reino,
+        img.stat-icon-img,
+        .queen-photo .queen-crown img {
+            background: transparent !important;
+            box-shadow: none !important;
+            border: none !important;
+            object-fit: contain !important;
+            filter: none !important;
+        }
+
+        .queen-photo .queen-crown {
+            background: transparent !important;
+            box-shadow: none !important;
+            border: none !important;
+        }
+
+        img.icone-reino {
+            display: inline-block;
+            vertical-align: middle;
+            width: 45px;
+            height: 45px;
+        }
+
+        img.icone-pequeno {
+            width: 28px;
+            height: 28px;
+        }
+
+        img.icone-titulo {
+            width: 65px;
+            height: 65px;
+        }
+
+        img.icone-grande {
+            width: 100px;
+            height: 100px;
+        }
+
+        .section-heading>img.icone-reino {
+            display: block;
+            margin: 10px auto 15px;
+        }
+
+        .queen-photo .queen-crown img {
+            width: 100px;
+            height: 90px;
+            border-radius: 0;
+        }
+
+        .floral-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .footer-info p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        @media (max-width: 600px) {
+
+            img.icone-titulo {
+                width: 50px;
+                height: 50px;
+            }
+
+            img.icone-grande {
+                width: 80px;
+                height: 80px;
+            }
+
+        }
+    </style>
+
+    <!-- JavaScript -->
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Decorações animadas -->
+
+    <div class="magic-particles" id="magicParticles" aria-hidden="true">
+    </div>
+
+    <!-- BORBOLETAS ENCANTADAS -->
+
+    <div class="butterfly-garden" aria-hidden="true">
+
+        <img src="img/icones/borboleta.png" class="butterfly butterfly-1" alt="">
+
+        <img src="img/icones/borboleta.png" class="butterfly butterfly-2" alt="">
+
+        <img src="img/icones/borboleta.png" class="butterfly butterfly-3" alt="">
+
+        <img src="img/icones/borboleta.png" class="butterfly butterfly-4" alt="">
+
+        <img src="img/icones/borboleta.png" class="butterfly butterfly-5" alt="">
+
+    </div>
+
+    <!-- CHUVA DE PETALAS ENCANTADAS -->
+
+    <div class="petal-garden" aria-hidden="true">
+
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+        <span class="petal"></span>
+
+    </div>
+
+    <!-- VAGALUMES ENCANTADOS -->
+
+    <div class="firefly-garden" aria-hidden="true">
+
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+        <span class="firefly"></span>
+
+    </div>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header" id="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+
+                <img src="img/logo/logo-reino.png..png" alt="Meu Pequeno Reino Felino" class="logo-reino">
+
+                <div class="logo-text">
+
+                    <span>Meu Pequeno</span>
+
+                    <strong>Reino Felino</strong>
+
+                </div>
+
+            </a>
+
+            <!-- Menu mobile -->
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-controls="navigation"
+                aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- Navegação -->
+
+            <nav class="navigation" id="navigation" aria-label="Menu principal">
+
+                <a href="index.html" class="active" aria-current="page">
+                    Início
+                </a>
+
+                <a href="moly.html">Moly</a>
+
+                <a href="filhotes.html">Filhotes</a>
+
+                <a href="diario.html">Diário</a>
+
+                <a href="galeria.html">Galeria</a>
+
+                <a href="cuidados.html">Cuidados</a>
+
+            </nav>
+
+            <!-- Administração -->
+
+            <a href="login.html" class="admin-link" aria-label="Área administrativa">
+
+                <img src="img/icones/cadeado.png" class="icone-reino icone-pequeno" alt="">
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-tag">
+
+                    ✧ Um conto de amor e patinhas ✧
+
+                </span>
+
+                <h1>
+
+                    Meu Pequeno
+
+                    <span>Reino Felino</span>
+
+                </h1>
+
+                <div class="hero-decoration">
+
+                    🌸 ✦ 🐾 ✦ 🌸
+
+                </div>
+
+                <p>
+
+                    Em um pequeno reino encantado,
+                    uma rainha chamada Moly deu vida
+                    a seis preciosos tesouros.
+                    Aqui, cada patinha conta uma história
+                    e cada momento se transforma
+                    em uma linda memória.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#familia" class="btn btn-primary">
+
+                        Conheça nossa família ♡
+
+                    </a>
+
+                    <a href="diario.html" class="btn btn-secondary">
+
+                        Nosso diário
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMAÇÕES DO REINO -->
+
+        <section class="kingdom-stats">
+
+            <div class="container stats-grid">
+
+                <!-- Rainha -->
+
+                <article class="stat-card stat-pink">
+
+                    <img src="img/icones/coroa.png?v=256" class="stat-icon-img" alt="Coroa real">
+
+                    <strong>1</strong>
+
+                    <h2>Rainha Moly</h2>
+
+                    <p>A mãe do nosso reino</p>
+
+                </article>
+
+                <!-- Filhotes -->
+
+                <article class="stat-card stat-lavender">
+
+                    <img src="img/icones/patinhas.png" class="stat-icon-img" alt="Patinhas reais">
+
+                    <strong>6</strong>
+
+                    <h2>Pequenos tesouros</h2>
+
+                    <p>Seis motivos para sorrir</p>
+
+                </article>
+
+                <!-- Idade -->
+
+                <article class="stat-card stat-green">
+
+                    <img src="img/icones/flor.png" class="stat-icon-img" alt="Flor encantada">
+
+                    <strong id="idadeFilhotes">
+
+                        --
+
+                    </strong>
+
+                    <h2>Dias de vida</h2>
+
+                    <p>Crescendo a cada dia</p>
+
+                </article>
+
+                <!-- Amor infinito -->
+
+                <article class="stat-card stat-gold">
+
+                    <img src="img/icones/brilhos.png" class="stat-icon-img" alt="Brilhos dourados">
+
+                    <strong>∞</strong>
+
+                    <h2>Amor infinito</h2>
+
+                    <p>Memórias para sempre</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- RAINHA MOLY -->
+
+        <section class="queen-section section floral-corners" id="familia">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+
+                        ✧ A estrela do nosso reino ✧
+
+                    </span>
+
+                    <h2>Conheça nossa rainha</h2>
+
+                    <div class="floral-divider">
+
+                        ── 🌸 ──
+
+                    </div>
+
+                </div>
+
+                <div class="queen-grid">
+
+                    <div class="queen-photo">
+
+                        <!-- Coroa original personalizada -->
+
+                        <span class="queen-crown">
+
+                            <img src="img/icones/coroa.png?v=256" alt="">
+
+                        </span>
+
+                        <img src="img/moly/moly.jpg" alt="Moly, a rainha do reino felino" loading="lazy">
+
+                    </div>
+
+                    <div class="queen-info">
+
+                        <span class="queen-label">
+
+                            Rainha do reino
+
+                        </span>
+
+                        <h3>Moly</h3>
+
+                        <p>
+
+                            Moly é a protagonista
+                            da nossa história.
+                            Uma linda gatinha de pelagem
+                            rajada e olhar encantador.
+
+                        </p>
+
+                        <p>
+
+                            No dia 25 de novembro de 2026,
+                            nossa pequena rainha iniciou
+                            um novo capítulo de sua vida:
+                            tornou-se mãe de seis
+                            adoráveis filhotes.
+
+                        </p>
+
+                        <a href="moly.html" class="btn btn-primary">
+
+                            Conheça a história da Moly
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NOSSOS FILHOTES -->
+
+        <section class="kittens-section section floral-corners" id="filhotes">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+
+                        ✧ As pequenas joias do reino ✧
+
+                    </span>
+
+                    <h2>Nossos pequenos tesouros</h2>
+
+                    <p>
+
+                        Seis patinhas de amor,
+                        seis histórias para acompanhar.
+
+                    </p>
+
+                    <div class="floral-divider" aria-hidden="true">
+                        <img src="img/icones/flor.png" alt="">
+                    </div>
+
+                    <div class="floral-divider">
+
+                        ──
+
+                        <img src="img/icones/borboleta.png" class="icone-reino icone-titulo" alt="">
+
+                        ──
+
+                    </div>
+
+                </div>
+
+                <!-- CONTADOR DE FAVORITOS -->
+
+                <div class="favorites-summary" id="favoritesSummary" hidden>
+
+                    <img src="img/icones/coracao.png" alt="">
+
+                    <div>
+                        <h3>Meus pequenos favoritos</h3>
+
+                        <p id="favoritesCount" role="status">
+                            0 de 6 pequenos tesouros favoritados
+                        </p>
+                    </div>
+
+                    <button type="button" id="clearFavorites" class="clear-favorites" disabled>
+                        Limpar favoritos
+                    </button>
+
+                </div>
+
+
+                <!-- FILTRO DOS PEQUENOS TESOUROS -->
+
+                <div class="kitten-filters" id="kittenFilters" hidden>
+
+                    <button type="button" class="kitten-filter is-active" id="filterAll" aria-pressed="true">
+                        <img src="img/icones/patinhas.png" alt="">
+                        <span id="filterAllCount">Todos (6)</span>
+                    </button>
+
+                    <button type="button" class="kitten-filter" id="filterFavorites" aria-pressed="false">
+                        <img src="img/icones/coracao.png" alt="">
+                        <span id="filterFavoritesCount">Favoritos (0)</span>
+                    </button>
+
+                </div>
+
+                <!-- MENSAGEM DE FAVORITOS VAZIOS -->
+
+                <div class="favorites-empty" id="favoritesEmpty" hidden>
+
+                    <img src="img/icones/coracao.png" alt="">
+
+                    <h3>Um jardim esperando por amor</h3>
+
+                    <p>
+                        Você ainda não possui pequenos tesouros
+                        nos seus favoritos.
+                        Escolha os gatinhos que encantaram seu coração!
+                    </p>
+
+                    <button type="button" id="showAllKittens">
+                        Conhecer todos os filhotes
+                    </button>
+
+                </div>
+
+
+
+                <div class="kittens-grid">
+
+                    <!-- FILHOTE 1 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-1.jpg" alt="Primeiro filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>🌸 Pequeno tesouro</span>
+
+                            <h3>Filhote 1</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-1">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FILHOTE 2 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-2.jpg" alt="Segundo filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>🦋 Pequeno tesouro</span>
+
+                            <h3>Filhote 2</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-2">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FILHOTE 3 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-3.jpg" alt="Terceiro filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>🌷 Pequeno tesouro</span>
+
+                            <h3>Filhote 3</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-3">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FILHOTE 4 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-4.jpg" alt="Quarto filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>✨ Pequeno tesouro</span>
+
+                            <h3>Filhote 4</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-4">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FILHOTE 5 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-5.jpg" alt="Quinto filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>🌿 Pequeno tesouro</span>
+
+                            <h3>Filhote 5</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-5">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FILHOTE 6 -->
+
+                    <article class="kitten-card">
+
+                        <div class="kitten-photo">
+
+                            <img src="img/filhotes/filhote-6.jpg" alt="Sexto filhote da Moly" loading="lazy">
+
+                        </div>
+
+                        <div class="kitten-info">
+
+                            <span>💜 Pequeno tesouro</span>
+
+                            <h3>Filhote 6</h3>
+
+                            <p>Nasceu em 25/11/2026</p>
+
+                            <a href="filhotes.html#filhote-6">
+
+                                Conhecer ♡
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="section-action">
+
+                    <a href="filhotes.html" class="btn btn-primary">
+
+                        Conheça todos os filhotes
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PAINEL DE CRESCIMENTO -->
+
+        <section class="section growth-section floral-corners">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <img src="img/icones/flor.png" class="growth-heading-icon" alt="">
+
+                    <h2>Crescendo no Reino</h2>
+
+                    <p>Pequenas patinhas, grandes descobertas.</p>
+
+                    <div class="floral-divider" aria-hidden="true">
+
+                        <img src="img/icones/flor.png" alt="">
+
+                    </div>
+
+                </div>
+
+                <div class="growth-birth">
+
+                    Nossos pequenos tesouros nasceram em
+
+                    <strong>25 de novembro de 2026</strong>
+
+                </div>
+
+                <div class="growth-grid">
+
+                    <article class="growth-card growth-pink">
+
+                        <img src="img/icones/patinhas.png" alt="">
+
+                        <strong id="growthDays">--</strong>
+
+                        <h3>Dias de vida</h3>
+
+                    </article>
+
+                    <article class="growth-card growth-lavender">
+
+                        <img src="img/icones/borboleta.png" alt="">
+
+                        <strong id="growthWeeks">--</strong>
+
+                        <h3>Semanas completas</h3>
+
+                    </article>
+
+                    <article class="growth-card growth-green">
+
+                        <img src="img/icones/flor.png" alt="">
+
+                        <strong id="growthMonths">--</strong>
+
+                        <h3>Meses completos</h3>
+
+                    </article>
+
+                    <article class="growth-card growth-gold">
+
+                        <img src="img/icones/coroa.png" alt="">
+
+                        <strong id="growthBirthday">--</strong>
+
+                        <h3>Dias para 1 aninho</h3>
+
+                    </article>
+
+                </div>
+
+                <div class="growth-progress">
+
+                    <div class="growth-progress-header">
+
+                        <h3>Rumo ao primeiro aniversário</h3>
+
+                        <strong id="growthPercentage">0%</strong>
+
+                    </div>
+
+                    <div class="growth-progress-track" id="growthProgress" role="progressbar"
+                        aria-label="Progresso até o primeiro aniversário" aria-valuemin="0" aria-valuemax="100"
+                        aria-valuenow="0">
+
+                        <div id="growthProgressBar" class="growth-progress-bar">
+                        </div>
+
+                    </div>
+
+                    <p id="growthMessage">
+
+                        Cada dia é uma nova página
+                        da nossa história de amor.
+
+                    </p>
+
+                    <small>
+
+                        Primeiro aniversário: 25/11/2027
+
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section class="section milestones-section floral-corners">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <img src="img/icones/coracao.png" class="milestones-heading-icon" alt="">
+
+                    <h2>Pequenas grandes conquistas</h2>
+
+                    <p>
+                        Cada pequena descoberta,
+                        uma memória para sempre.
+                    </p>
+
+                    <div class="floral-divider" aria-hidden="true">
+
+                        <img src="img/icones/flor.png" alt="">
+
+                    </div>
+
+                </div>
+
+                <!-- Resumo das conquistas -->
+
+                <div class="milestones-summary">
+
+                    <div>
+                        <strong id="milestonesCompleted">0</strong>
+                        <span>Registradas</span>
+                    </div>
+
+                    <div>
+                        <strong id="milestonesPending">0</strong>
+                        <span>Aguardando</span>
+                    </div>
+
+                    <div>
+                        <strong id="milestonesPercentage">0%</strong>
+                        <span>Progresso</span>
+                    </div>
+
+                </div>
+
+                <!-- Barra de progresso -->
+
+                <div class="milestones-track" id="milestonesProgress" role="progressbar"
+                    aria-label="Conquistas registradas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+
+                    <div id="milestonesBar" class="milestones-bar">
+                    </div>
+
+                </div>
+
+                <!-- Cards gerados pelo JavaScript -->
+
+                <div class="milestones-grid" id="milestonesGrid">
+                </div>
+
+
+                <p class="milestones-footer">
+                    Cada gatinho tem seu próprio tempo
+                    e sua maneira especial de descobrir o mundo.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             DIÁRIO DO REINO
+        ====================================== -->
+
+        <section class="diary-section section floral-corners" id="diario">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+                        ✧ Cada dia, um novo capítulo ✧
+                    </span>
+
+                    <img src="img/icones/livro.png" class="icone-reino icone-grande" alt="">
+
+                    <h2>Diário do reino</h2>
+
+                    <p>
+                        Uma coleção de momentos,
+                        descobertas e pequenas conquistas.
+                    </p>
+
+                </div>
+
+                <div class="diary-grid">
+
+                    <!-- CAPÍTULO 1 -->
+
+                    <article class="diary-card">
+
+                        <span class="diary-icon">🐣</span>
+
+                        <time datetime="2026-11-25">
+                            25 de novembro de 2026
+                        </time>
+
+                        <h3>O início de um conto</h3>
+
+                        <p>
+                            O dia em que seis pequenos
+                            tesouros chegaram ao mundo
+                            e nosso reino ganhou ainda
+                            mais amor.
+                        </p>
+
+                        <a href="diario.html">
+                            Ler capítulo →
+                        </a>
+
+                    </article>
+
+                    <!-- CAPÍTULO 2 -->
+
+                    <article class="diary-card">
+
+                        <span class="diary-icon">🍼</span>
+
+                        <time datetime="2026-12-03">
+                            03 de dezembro de 2026
+                        </time>
+
+                        <h3>O aconchego da mamãe</h3>
+
+                        <p>
+                            Um registro dos pequenos
+                            juntinhos da Moly,
+                            em seus primeiros dias de vida.
+                        </p>
+
+                        <a href="diario.html">
+                            Ler capítulo →
+                        </a>
+
+                    </article>
+
+                    <!-- CAPÍTULO 3 -->
+
+                    <article class="diary-card">
+
+                        <span class="diary-icon">🌸</span>
+
+                        <time datetime="2026-12-08">
+                            08 de dezembro de 2026
+                        </time>
+
+                        <h3>Descobrindo o mundo</h3>
+
+                        <p>
+                            Com treze dias de vida,
+                            nossos pequenos começam
+                            a revelar seus olhinhos
+                            e suas características.
+                        </p>
+
+                        <a href="diario.html">
+                            Ler capítulo →
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <!-- BOTÃO DO DIÁRIO -->
+
+                <div class="section-action">
+
+                    <a href="diario.html" class="btn btn-primary">
+
+                        Abrir nosso diário
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             GALERIA DE MEMÓRIAS
+        ====================================== -->
+
+        <section class="gallery-section section floral-corners" id="galeria">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+                        ✧ Instantes que guardamos para sempre ✧
+                    </span>
+
+                    <img src="img/icones/camera.png" class="icone-reino icone-grande" alt="">
+
+                    <h2>Memórias encantadas</h2>
+
+                    <p>
+                        Um álbum cheio de amor,
+                        ronronados e pequenas patinhas.
+                    </p>
+
+                </div>
+
+                <!-- FOTOGRAFIAS -->
+
+                <div class="gallery-grid">
+
+                    <img src="img/familia/familia-1.jpg" alt="Moly com seus filhotes" loading="lazy">
+
+                    <img src="img/moly/moly-2.jpg" alt="Retrato da Moly" loading="lazy">
+
+                    <img src="img/familia/familia-2.jpg" alt="A família felina reunida" loading="lazy">
+
+                </div>
+
+                <!-- BOTÃO DA GALERIA -->
+
+                <div class="section-action">
+
+                    <a href="galeria.html" class="btn btn-primary">
+
+                        Explorar nossa galeria
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             MENSAGEM ESPECIAL
+        ====================================== -->
+
+        <section class="love-section">
+
+            <div class="container">
+
+                <span class="love-icon">
+
+                    <img src="img/icones/patinhas.png" class="icone-reino icone-grande" alt="">
+
+                </span>
+
+                <h2>
+                    Pequenas patinhas,
+                    grandes histórias.
+                </h2>
+
+                <p>
+                    O tempo passa, os pequenos crescem,
+                    mas o amor e as memórias
+                    permanecem para sempre.
+                </p>
+
+                <span>
+                    ♡ Com amor, nossa família felina ♡
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    
+    <!-- =====================================
+         RODAPÉ
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <!-- SOBRE O REINO -->
+
+            <div class="footer-about">
+
+                <img src="img/logo/logo-reino.png..png" alt="Logo do Meu Pequeno Reino Felino"
+                    class="footer-logo-reino">
+
+                <p>
+                    Um jardim encantado de amor,
+                    memórias e pequenas patinhas.
+                </p>
+
+            </div>
+
+            <!-- LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Explore o reino</h3>
+
+                <a href="index.html">Início</a>
+
+                <a href="moly.html">Rainha Moly</a>
+
+                <a href="filhotes.html">Filhotes</a>
+
+                <a href="diario.html">Diário</a>
+
+                <a href="galeria.html">Galeria</a>
+
+                <a href="cuidados.html">Cuidados</a>
+
+            </div>
+
+            <!-- INFORMAÇÕES -->
+
+            <div class="footer-info">
+
+                <h3>Nosso reino</h3>
+
+                <p>
+
+                    <img src="img/icones/coroa.png?v=256" class="icone-reino icone-pequeno" alt="">
+
+                    Uma rainha
+
+                </p>
+
+                <p>
+
+                    <img src="img/icones/patinhas.png" class="icone-reino icone-pequeno" alt="">
+
+                    Seis pequenos tesouros
+
+                </p>
+
+                <p>
+
+                    <img src="img/icones/coracao.png" class="icone-reino icone-pequeno" alt="">
+
+                    Amor infinito
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- DIREITOS AUTORAIS -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="currentYear">2026</span>
+                Meu Pequeno Reino Felino.
+            </p>
+
+            <p>
+                Feito com amor e um toque de magia. ✨
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- CONTROLE DA MAGIA DO REINO -->
+
+    <button id="magicToggle" class="magic-toggle" type="button" aria-label="Animações decorativas" aria-pressed="false"
+        title="Controle da magia" hidden>
+
+        <img src="img/icones/brilhos.png" alt="" class="magic-toggle-icon">
+
+        <span id="magicToggleText">
+            Magia
+        </span>
+
+    </button>
+
+    <!-- VOLTAR AO TOPO ENCANTADO -->
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Voltar ao topo da página"
+        title="Voltar ao topo" hidden>
+
+        <span class="back-top-arrow" aria-hidden="true">⌃</span>
+
+        <img src="img/icones/patinhas.png" class="back-top-paw" alt="">
+
+    </button>
+
+
+</body>
+
+</html>
